@@ -1,0 +1,23 @@
+Q1  # Given three numbers a, b and c. Find the greatest number among them
+
+# a = 10
+# b = 20
+# c = 30
+
+# if a>b and a>c:
+#     print(" a is greater number")
+
+# elif b>a and b>c:
+#     print(" b is greater number")
+
+# else:
+#     print(" c is greater number")
+
+
+
+a = 5;
+b = 15;
+
+c = a+b;
+d = a-b;
+e = a*b;
